@@ -1,0 +1,51 @@
+{
+  "users": [
+    {
+      "id": "5652cacd-5cf4-4a68-9efa-bd7c56c26038",
+      "name": "Citypark Official",
+      "email": "official@citypark.local",
+      "role": "official",
+      "passwordSalt": "3ffc11ced107f1f100914f6904b7c677",
+      "passwordHash": "4804e37ee7926ab9a953c8441392ec9f3bb79e7b2a1caa60bd79d43e99ec5eea7ba7194bfaf7051e6d8e9fa6f7931b85457e78c257a14efc28aa79739c564f95",
+      "createdAt": "2026-12-03T15:57:54.789Z"
+    },
+    {
+      "id": "49ff0c7b-be26-456e-9d7e-463bb7eb878e",
+      "name": "Keith Mutabvuri",
+      "email": "mutabvurik@gmail.com",
+      "role": "driver",
+      "passwordSalt": "1d826cdda57d99a494a94c5172858902",
+      "passwordHash": "fbcfb3e89a65003bb75ecc8f1fb86945c107fd6ad8457314309302750c92f122350e089e552ed821bfd13caf8029b775b48ebe7be7781d7a0b9d147ebb99c6af",
+      "createdAt": "2026-12-03T15:58:56.319Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "e9d8d304-ebed-4a55-bd9a-fbc654679953",
+      "userId": "49ff0c7b-be26-456e-9d7e-463bb7eb878e",
+      "plate": "AEH 1418",
+      "hours": 2,
+      "amountCents": 200,
+      "currency": "USD",
+      "status": "demo_paid",
+      "createdAt": "2026-12-03T15:59:14.975Z",
+      "expiresAt": "2026-12-03T16:14:14.975Z",
+      "completedAt": "2026-12-03T15:59:20.177Z"
+    }
+  ],
+  "parkingSessions": [
+    {
+      "id": "6cc04f81-74c0-4982-acac-cd24f2aa5ef7",
+      "orderId": "e9d8d304-ebed-4a55-bd9a-fbc654679953",
+      "userId": "49ff0c7b-be26-456e-9d7e-463bb7eb878e",
+      "plate": "AEH 1418",
+      "hours": 2,
+      "amountCents": 200,
+      "currency": "USD",
+      "token": "CP-66075FDF4899",
+      "startsAt": "2026-12-03T15:59:20.177Z",
+      "expiresAt": "2026-12-03T17:59:20.177Z",
+      "paymentStatus": "demo_paid"
+    }
+  ]
+}
