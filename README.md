@@ -17,7 +17,6 @@ Driver accounts can be created from the sign-in page. The local development offi
 - Email: `official@citypark.local`
 - Password: `CityParkDev!2026`
 
-Change these before any shared use. The official account is created the first time the data file is initialized.
 
 ## Parking and payment settings
 
